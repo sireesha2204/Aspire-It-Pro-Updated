@@ -36,3 +36,16 @@ footer{background:var(--navy);color:#cfd8ee;padding:70px 7vw 30px}footer h2,foot
 .offices{display:grid;gap:16px;margin-top:24px}
 .offices address{font-style:normal;line-height:1.7;padding:18px 22px;border:1px solid #dbe1ef;border-left:4px solid #ee3158;border-radius:10px;background:#fff}
 .offices h3{margin:0 0 6px;font-size:1.15rem;color:var(--navy)}
+
+/* Responsive fixes */
+img{max-width:100%}
+.split>*,.cols>*,.grid>*{min-width:0}
+h1,h2,h3,p,address,a{overflow-wrap:break-word}
+header>img{max-width:70%;object-fit:contain}
+.hero h1{font-size:clamp(2rem,5vw,4rem)}
+@media(max-width:1000px){.modal{max-width:none}.split{gap:40px}.cols{gap:32px}}
+@media(max-width:640px){body{font-size:16px}header{padding:10px 5vw}header>img{height:40px}.menu{color:var(--navy);padding:4px 8px}
+.hero{padding-block:72px}.modal{padding:20px}.stats{gap:20px}.stats b{font-size:2rem}.offices address{padding:14px 16px}
+.lead{margin-bottom:36px}.btn{text-align:center}footer{padding:48px 6vw 24px}footer img{height:44px}.tile{padding:20px}}git add .
+                                                                                                                        git commit -m "responsive fixes"
+                                                                                                                        git push
