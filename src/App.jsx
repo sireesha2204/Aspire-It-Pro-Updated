@@ -28,7 +28,7 @@ export default function App() {
           <form onSubmit={(e) => sendMail(e, "Subscribe")}><h3>Join Our Community</h3><p>We will only send relevant news and no spam</p><input name="email" type="email" placeholder="Email" aria-label="Email" required /><button className="btn">Subscribe</button></form>
           <div>{link("About", "About Us")}<a href={SITE}>Blog</a>{link("Contact", "Contact Us")}<span>Privacy Policy</span></div>
         </div>
-        <small><a href="https://pulsedigimedia.com/">Powered by Pulse Digital Media</a> ©2026 All Rights Reserved to ASPIRE IT PRO</small>
+        <small className="copy"><span>©2026 All Rights Reserved to ASPIRE IT PRO</span><a href="https://pulsedigimedia.com/" target="_blank" rel="noopener noreferrer">Discovered by : Pulse Digital Media</a></small>
       </footer>
     </>
   );

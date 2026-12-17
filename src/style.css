@@ -48,3 +48,9 @@ header>img{max-width:70%;object-fit:contain}
 .hero{padding-block:72px}.modal{padding:20px}.stats{gap:20px}.stats b{font-size:2rem}.offices address{padding:14px 16px}
 .lead{margin-bottom:36px}.btn{text-align:center}footer{padding:48px 6vw 24px}footer img{height:44px}.tile{padding:20px}}
 
+.copy{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.copy span,.copy a{margin:0}
+/* side scroll stop */
+html,body{max-width:100%;overflow-x:clip;overscroll-behavior-x:none}
+img,video,iframe{max-width:100%}
+html,body{max-width:100%;overflow-x:clip;overscroll-behavior:none}
